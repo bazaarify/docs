@@ -15124,12 +15124,12 @@ Create Listing API publishes information on online listing sources. We post pres
             + fbCoverOptOut: true (boolean) - Update cover photo on your facebook profile.
                                                     Select ‘true’ if you want to opt out from updating the cover photo on your FB business page.
                                                     Select ‘false’ if you want to opt in to updating the cover photo on your FB business page.
-            + gmbProfileOptOut: false (boolean) - Opt out from the google specific section on the profile page.
-                                                        Select ‘true’ if you want to opt out from updating information such as category and related attributes and more hours on your Google Business Profile page.
-                                                        Select ‘false’ if you want to opt in to updating information such as category and related attributes and more hours on your Google Business Profile page.
-            + businessProfileOptOut: true (boolean) - Opt out from the business profile section.
-                                                            Select ‘true’ if you want to opt out from updating NAP information on your Google Business Profile page.
-                                                            Select ‘false’ if you want to opt in to updating NAP information on your Google Business Profile page.
+            + gmbProfileOptOut: false (boolean) - Sync categories and related fields: Changes to your categories, attributes, action links, and Google More Hours sync to your Google Business Profile.
+                                                        Select ‘false’ to sync these changes to your Google Business Profile.
+                                                        Select ‘true’ if you want to opt out and stop syncing these changes to your Google Business Profile.
+            + businessProfileOptOut: true (boolean) - Sync name and address: Changes to your name and address sync to your Google Business Profile.
+                                                            Select ‘false’ to sync these changes to your Google Business Profile.
+                                                            Select ‘true’ if you want to opt out and stop syncing these changes to your Google Business Profile.
         + covidInfo (object) - Provide this data for updating any COVID specific information you want to share with your customers.
             + postDescription (string) - This information is posted and updated on your Google business profile page and your FB business page.
             + covid19SupportLink (string) - Should be a valid covid19 support url
@@ -15139,6 +15139,7 @@ Create Listing API publishes information on online listing sources. We post pres
             + bingCategories (array) - You can add a maximum of up to 3 categories.
             + bingPhoneNumber (string) - You can provide a phone number which will be pushed only to your Bing listing site and will override the primary phone number set.
             + bingDescription (string) - An ‘About the business description’. Bing description cannot be more than 4096 characters.
+            + bingWebsiteUrl (string) - Website url will update on bing listing. This website URL will override your existing website URL on your Bing listing.
         + internalListing (object) - Provide data for microsite listing purpose.
             + description (required, string) - An ‘about your business’ description. Business description cannot be more than 5000 characters and cannot be less than 200 characters.
             + subCategories (array) - Primary category of business.
@@ -15608,7 +15609,8 @@ crossbusiness.family_kids.kids_playarea, crossbusiness.barservice.happyhour Cros
                     "bingCategories": [
                         "Art Restoration Service"
                     ],
-                    "bingPhoneNumber": "(415) 673-0868"
+                    "bingPhoneNumber": "(415) 673-0868",
+                    "bingWebsiteUrl": "https://www.bing.com"
 
                 },
                  "internalListing": {
@@ -15927,12 +15929,12 @@ The Update Listing API will update the location details on all your listings sit
             + fbCoverOptOut: true (boolean) - Update cover photo on your facebook profile.
                                                     Select ‘true’ if you want to opt out from updating the cover photo on your FB business page.
                                                     Select ‘false’ if you want to opt in to updating the cover photo on your FB business page.
-            + gmbProfileOptOut: false (boolean) - Opt out from the google specific section on the profile page.
-                                                        Select ‘true’ if you want to opt out from updating information such as category and related attributes and more hours on your Google Business Profile page.
-                                                        Select ‘false’ if you want to opt in to updating information such as category and related attributes and more hours on your Google Business Profile page.
-            + businessProfileOptOut: true (boolean) - Opt out from the business profile section.
-                                                            Select ‘true’ if you want to opt out from updating NAP information on your Google Business Profile page.
-                                                            Select ‘false’ if you want to opt in to updating NAP information on your Google Business Profile page.
+            + gmbProfileOptOut: false (boolean) - Sync categories and related fields: Changes to your categories, attributes, action links, and Google More Hours sync to your Google Business Profile.
+                                                        Select ‘false’ to sync these changes to your Google Business Profile.
+                                                        Select ‘true’ if you want to opt out and stop syncing these changes to your Google Business Profile.
+            + businessProfileOptOut: true (boolean) - Sync name and address: Changes to your name and address sync to your Google Business Profile.
+                                                            Select ‘false’ to sync these changes to your Google Business Profile.
+                                                            Select ‘true’ if you want to opt out and stop syncing these changes to your Google Business Profile.
         + covidInfo (object) - Provide this data for updating any COVID specific information you want to share with your customers.
             + postDescription (string) - This information is posted and updated on your Google business profile page and your FB business page.
             + covid19SupportLink (string) - Should be a valid covid19 support url
@@ -15942,6 +15944,7 @@ The Update Listing API will update the location details on all your listings sit
             + bingCategories (array) - You can add a maximum of up to 3 categories.
             + bingPhoneNumber (string) - You can provide a phone number which will be pushed only to your Bing listing site and will override the primary phone number set.
             + bingDescription (string) - An ‘About the business description’. Bing description cannot be more than 4096 characters.
+            + bingWebsiteUrl (string) - Website url will update on bing listing. This website URL will override your existing website URL on your Bing listing.
         + internalListing (object) - Provide data for microsite listing purpose.
             + description (required, string) - An ‘about your business’ description. Business description cannot be more than 5000 characters and cannot be less than 200 characters.
             + subCategories (array) - Primary category of business.
@@ -16411,7 +16414,8 @@ The Update Listing API will update the location details on all your listings sit
                     "bingCategories": [
                         "Art Restoration Service"
                     ],
-                    "bingPhoneNumber": "(415) 673-0868"
+                    "bingPhoneNumber": "(415) 673-0868",
+                    "bingWebsiteUrl": "https://www.bing.com"
 
                 },
                  "internalListing": {
@@ -16733,12 +16737,12 @@ The Get Listing API will get the listing information for the given business numb
             + fbCoverOptOut: true (boolean) - Update cover photo on your facebook profile.
                                                     Select ‘true’ if you want to opt out from updating the cover photo on your FB business page.
                                                     Select ‘false’ if you want to opt in to updating the cover photo on your FB business page.
-            + gmbProfileOptOut: false (boolean) - Opt out from the google specific section on the profile page.
-                                                        Select ‘true’ if you want to opt out from updating information such as category and related attributes and more hours on your Google Business Profile page.
-                                                        Select ‘false’ if you want to opt in to updating information such as category and related attributes and more hours on your Google Business Profile page.
-            + businessProfileOptOut: true (boolean) - Opt out from the business profile section.
-                                                            Select ‘true’ if you want to opt out from updating NAP information on your Google Business Profile page.
-                                                            Select ‘false’ if you want to opt in to updating NAP information on your Google Business Profile page.
+            + gmbProfileOptOut: false (boolean) - Sync categories and related fields: Changes to your categories, attributes, action links, and Google More Hours sync to your Google Business Profile.
+                                                        Select ‘false’ to sync these changes to your Google Business Profile.
+                                                        Select ‘true’ if you want to opt out and stop syncing these changes to your Google Business Profile.
+            + businessProfileOptOut: true (boolean) - Sync name and address: Changes to your name and address sync to your Google Business Profile.
+                                                            Select ‘false’ to sync these changes to your Google Business Profile.
+                                                            Select ‘true’ if you want to opt out and stop syncing these changes to your Google Business Profile.
         + covidInfo (object) - Provide this data for updating any COVID specific information you want to share with your customers.
             + postDescription (string) - This information is posted and updated on your Google business profile page and your FB business page.
             + covid19SupportLink (string) - Should be a valid covid19 support url
@@ -16748,6 +16752,7 @@ The Get Listing API will get the listing information for the given business numb
             + bingCategories (array) - You can add a maximum of up to 3 categories.
             + bingPhoneNumber (string) - You can provide a phone number which will be pushed only to your Bing listing site and will override the primary phone number set.
             + bingDescription (string) - An ‘About the business description’. Bing description cannot be more than 4096 characters.
+            + bingWebsiteUrl (string) - Website url will update on bing listing. This website URL will override your existing website URL on your Bing listing.
         + internalListing (object) - Provide data for microsite listing purpose.
             + description (required, string) - An ‘about your business’ description. Business description cannot be more than 5000 characters and cannot be less than 200 characters.
             + subCategories (array) - Primary category of business.
@@ -17218,7 +17223,8 @@ The Get Listing API will get the listing information for the given business numb
                     "bingCategories": [
                         "Art Restoration Service"
                     ],
-                    "bingPhoneNumber": "(415) 673-0868"
+                    "bingPhoneNumber": "(415) 673-0868",
+                    "bingWebsiteUrl": "https://www.bing.com"
 
                 },
                  "internalListing": {
